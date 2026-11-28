@@ -3,6 +3,7 @@
 * **Grade:** 5th Semester Computer Science 🇮🇩
 * **Interests:** Programming, Music and Video Games
 * **Status:** Looking for Internship
+* **Contact:** [Email](mailto:haiqalaly@protonmail.com)
 
 ---
 
