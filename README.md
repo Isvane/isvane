@@ -1,4 +1,4 @@
-### About Me ❤️
+### About Me 💚
 
 * **Grade:** 5th Semester Computer Science 🇮🇩
 * **Interests:** Programming, Music and Video Games
@@ -25,6 +25,6 @@
   
 ### Tech Stack
 
-* **Languages:** Rust, Go, PHP
+* **Languages:** Rust, Go, Java
 * **Databases:** PostgreSQL, Redis
 * **Tools:** Docker, Git, Kafka
