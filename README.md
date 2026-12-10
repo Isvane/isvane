@@ -26,6 +26,6 @@
   
 ### Tech Stack
 
-* **Languages:** Rust, Go, Java
+* **Languages:** Rust, Go, JavaScript
 * **Databases:** PostgreSQL, Redis
 * **Tools:** Docker, Git, Kafka
