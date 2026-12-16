@@ -3,7 +3,7 @@
 * **Grade:** 5th Semester Informatics 🇮🇩
 * **Interests:** Programming, Music and Video Games
 * **Status:** Looking for Internship
-* **Contact:** [Email](mailto:alyhazamy@protonmail.com) | [LinkedIn](www.linkedin.com/in/haiqal-hazamy)
+* **Contact:** [Email](mailto:alyhazamy@protonmail.com) | [LinkedIn](https://linkedin.com/in/haiqal-hazamy)
 
 ---
 
