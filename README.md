@@ -1,7 +1,7 @@
-### About Me 💙
+### About Me
 
 * **Grade:** 5th Semester Informatics 🇮🇩
-* **Interests:** Programming, Music and Video Games
+* **Interests:** Programming, Music and History
 * **Status:** Looking for Internship
 * **Contact:** [Email](mailto:alyhazamy@protonmail.com) | [LinkedIn](https://linkedin.com/in/haiqal-hazamy)
 
@@ -19,13 +19,13 @@
 
 - **[fuzzies](https://github.com/Isvane/fuzzies)** — Memory-mapped FST spellchecker and fuzzy search library in Rust (with Node.js bindings) 🦀
 - **[axie](https://github.com/Isvane/axie)** — Load-balanced async backend built with Pingora, Axum, PostgreSQL, Docker, and Casbin RBAC 🦀
-- **[fluss](https://github.com/Isvane/fluss)** — Distributed Kafka message streaming service in Go 🐹
+- **[fluss](https://github.com/Isvane/fluss)** — Interactive Kafka message streaming service in Go 🐹
 
 ---
 
   
 ### Tech Stack
 
-* **Languages:** Rust, Go, Node
+* **Languages:** Rust, Go, JS
 * **Databases:** PostgreSQL, Redis
-* **Tools:** Docker, Git, Kafka
+* **Tools:** Docker, Git, Kafka, Linux
