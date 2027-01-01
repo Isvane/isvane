@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Cordelia Banner" width="100%" />
+</p>
+
 ### About Me
 
 * **Grade:** 5th Semester Informatics 🇮🇩
